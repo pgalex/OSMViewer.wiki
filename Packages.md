@@ -2,3 +2,4 @@
 * **drawingStyle.forms** - forms for editing drawing style.
 * **fileIO** - interfaces and classes organizing reading/writing files
 * **map** - classes for objects on a map; objects and its containers. Lines, polygons, points, its positions, definition tags, drawing style index, etc. Also composition of this objects - map. 
+* **osmXml** - contains class uses for to represent object from .osm XML files. Nodes, ways, relations, tags, filling by parser and ready for converting to map objects
