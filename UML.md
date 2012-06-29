@@ -1,1 +1,1 @@
-Use ArgoUml to view UML diagrams of program
+Use ArgoUml to view UML diagrams.
