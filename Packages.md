@@ -1,5 +1,0 @@
-* **drawingStyles** - classes for manipulation "styles" that contains information about objects that should be displayed on a map, and how to draw this objects. Main interface is StyleViewer. StyleEditor is created for use in a drawing styles editing form. Objects are defines by tags, but for optimization, access to style (how to draw this object on a map) can be only by special index. Index is just a position of style in array, for optimization, too. While drawing map object first time "index" can be founded by tags.
-* **drawingStyles.forms** - forms for editing drawing style.
-* **IO** - interfaces and classes uses for reading/writing files
-* **map** - classes for objects on a map; objects and its containers. Lines, polygons, points, its positions, definition tags, drawing style index, etc. Also composition of this objects - map. 
-* **osmXml** - contains class uses for to represent object from .osm XML files. Nodes, ways, relations, tags, filling by parser and ready for converting to map objects
